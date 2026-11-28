@@ -12,7 +12,7 @@
 
 ## 📥 Скачать
 Актуальную версию русификатора можно скачать на странице релизов:
-👉 **[Скачать ResistRus.zip (Releases)]([https://github.com](https://github.com/Century1402/Resist_RUS/releases))**
+👉 **[Скачать ResistRus.zip (Releases)](https://github.com)**
 
 ---
 
